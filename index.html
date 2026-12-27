@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Synovae · CRISP proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;background:#111;overflow:hidden;font-family:'Inter',Arial,sans-serif}
+#viewport{position:fixed;inset:0 0 56px 0;display:flex;align-items:center;justify-content:center}
+#stage{position:relative;width:1920px;height:1080px;transform-origin:center center;flex:none}
+#stage>section{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;opacity:0;visibility:hidden;transition:opacity .35s}
+#stage>section.on{opacity:1;visibility:visible}
+#stage>section *{box-sizing:border-box}
+#stage aside{display:none}
+#bar{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;justify-content:center;gap:10px;background:#111;color:#ddd;font-size:15px;padding:0 12px}
+#bar button{background:#2a2a2a;color:#eee;border:1px solid #444;border-radius:8px;padding:8px 14px;font:inherit;cursor:pointer}
+#bar button.act{background:#c4502a;border-color:#d9704a;color:#fff}
+#bar .sp{flex:1}
+#count{min-width:64px;text-align:center}
+@media (max-width:600px){#bar{gap:6px;font-size:13px}#bar button{padding:7px 10px}}
+#stage>section{padding:0;background:#f6f5f1;font-family:'Inter',Arial,sans-serif;font-variant-numeric:lining-nums;color:#23272b}
+#stage>section.light{background:#f6f5f1}
+#stage>section.mist{background:#dfe6ea}
+#stage>section.dark{background:#23272b}
+.ph{position:absolute;right:0;top:0;width:960px;height:1080px;object-fit:cover}
+.cov{width:1160px}
+.k{position:absolute;left:128px;top:128px;width:700px;font-size:26px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#c4502a;margin:0}
+#stage>section.dark .k{color:#e2683c}
+.h{position:absolute;left:128px;top:220px;width:720px;font-family:'Instrument Serif',Georgia,serif;font-variant-numeric:lining-nums;font-weight:500;font-size:108px;line-height:1.02;color:#23272b;margin:0}
+#stage>section.dark .h{color:#efede7}
+.h i{color:#c4502a}
+#stage>section.dark .h i{color:#e2683c}
+.num{position:absolute;left:116px;top:230px;width:800px;font-size:230px;font-weight:300;letter-spacing:-.04em;line-height:1;color:#c4502a;margin:0}
+.sub{position:absolute;left:128px;top:520px;width:720px;font-family:'Instrument Serif',Georgia,serif;font-variant-numeric:lining-nums;font-size:60px;line-height:1.1;color:#23272b;margin:0}
+.foot{position:absolute;left:128px;top:860px;width:740px;font-size:44px;line-height:1.25;color:#23272b;margin:0}
+#stage>section.dark .foot{color:#dfe6ea}
+.field{position:absolute;right:0;top:0;width:960px;height:1080px;background:#dfe6ea;display:flex;flex-direction:column;justify-content:center;padding:0 128px;box-sizing:border-box}
+.fbig{white-space:nowrap;font-size:150px;font-weight:300;letter-spacing:-.04em;line-height:1;color:#c4502a;margin:0}
+.fsub{font-family:'Instrument Serif',Georgia,serif;font-size:60px;line-height:1.1;color:#23272b;margin:32px 0 0}
+.rf{gap:44px}
+.rw{font-family:'Instrument Serif',Georgia,serif;font-size:72px;line-height:1;color:#23272b;margin:0}
+.rl{font-size:36px;color:#4a5056;margin:8px 0 0}
+.vc{position:absolute;top:0;height:1080px;padding:0 96px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}
+.dot{display:block;width:72px;height:72px;border-radius:50%}
+.vn{font-family:'Instrument Serif',Georgia,serif;font-size:150px;line-height:1;color:#23272b;margin:40px 0 16px}
+.vl{font-size:44px;color:#23272b;margin:0}
+.quote{position:absolute;left:128px;top:260px;width:540px;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:64px;line-height:1.12;color:#efede7;margin:0}
+.brand{position:absolute;left:128px;bottom:128px;width:560px;font-family:'Instrument Serif',Georgia,serif;font-size:56px;letter-spacing:.08em;color:#efede7;margin:0}
+.thin{font-family:'Inter',Arial,sans-serif;font-size:28px;letter-spacing:.04em;color:#dfe6ea}
+</style>
+</head>
+<body>
+<div id="viewport"><div id="stage">
+<section id="en-1" class="dark">
+<img class="ph cov" src="a/cover.jpg" alt="On a frosty field path a woman crouches and gives her fox-red Labrador one crisp from an open CRISP can" style="object-position:100% center"><p class="k">Your dog eats stool<br>on&nbsp;the&nbsp;walk</p><p class="quote">“I stopped yelling ‘Pfui!’ on every walk, and started popping the&nbsp;can.”</p><p class="brand">CRISP<br><span class="thin">Daily crisps for dogs that eat&nbsp;stool</span></p>
+<aside>The problem: the dog eats stool on the walk, and the owner shouts “Pfui!” every time. CRISP is a daily crisp in a pocket can: popping the lid is the cue, one crisp each time the dog turns away from the verge, all part of the daily serving. Prepared by Jairo, for partners only. Images are AI concepts.</aside>
+</section>
+<section id="en-2" class="light">
+<p class="k">CRISP in short</p><p class="h">A crisp for the walk. <i>A can for the&nbsp;pocket.</i></p><p class="foot">Humic base, like&nbsp;GROUND.</p><img class="ph" src="a/open.jpg" alt="A CRISP can on its side on slate, crisps sliding out, one snapped in half">
+<aside>Planned price €37.90 a month, four months €127.90. CRISP works if a month’s can costs us €8.76 or less at the lab. A first four-month order then leaves €29.87. The closest competitor at that price is Treatsy, €37.99 a month (zooplus.de, 27 Dec 2026). Place in the launch order not decided (GROUND, STILL, COIL, DUO so far).</aside>
+</section>
+<section id="en-3" class="light">
+<p class="k">Market proof</p><p class="h">Germans pay to stop stool&nbsp;eating.</p><p class="foot">Treatsy, zooplus.de, 27&nbsp;Dec</p><div class="field"><p class="fbig">€37.99</p><p class="fsub">a month at&nbsp;Treatsy<span style="display:block;font-family:Inter,Arial,sans-serif;font-size:150px;font-weight:300;letter-spacing:-.04em;line-height:1;color:#c4502a;margin-top:56px">€12.50</span><span style="display:block;margin-top:32px">a month, market&nbsp;middle</span></p></div>
+<aside>Per month for a 20 kg dog. Treatsy anti-stool-eating chews: 60 for €37.99, 2 a day = €37.99 a month (zooplus.de, 27 Dec; only about 10 reviews). REAVET drops: 180 for €24.99, about 3 a day = €12.50 (zooplus.de, 27 Dec). Lucky Pets tablets: about 300 for €24.93, 4 a day = €9.97 (luckypets.de, 26 Dec). Tierliebhaber drops €43.90, Leo Löwenherz €39.90, AniForte €34.99 a pack, monthly cost not shown. Downsides: only Treatsy proves €38; searches are steady but slowly falling (Google Trends, 5 years); the market leader Tierliebhaber is declining. Brandsearch: Tierliebhaber 137 ads, Lucky Pets 56 ads.</aside>
+</section>
+<section id="en-4" class="mist">
+<p class="k">The old way</p><p class="h">A tub of drops he spits&nbsp;out.</p><p class="foot"><b>CRISP:</b> a crisp he wants, on&nbsp;the&nbsp;walk.</p><img class="ph" src="a/old.jpg" alt="A Labrador on a sofa turns away from a soft brown drop beside a plain white tub" style="object-position:center 60%">
+<aside>What is on sale: drops, tablets and soft snacks, given at home. The complaint we found at two brands: the dog refuses the drops or spits them out (German 1–3 star reviews, 26 Dec). And stool eating happens on the walk, not at home. CRISP is a dry crisp the dog wants as a reward, given where the habit happens.</aside>
+</section>
+<section id="en-5" class="dark">
+<p class="k">What is new</p><p class="h">A crisp with a&nbsp;job. <i>Given where it&nbsp;happens.</i></p><p class="foot">Not found on zooplus.de.</p><img class="ph" src="a/first.jpg" alt="A gloved hand holds a stack of thin crisps, one snapped to show the airy inside">
+<aside>zooplus.de searches, 26 Dec 2026: “Hundechips” finds plain meat chips only (BULT, €2.49); “Kotfressen” finds drops, tablets and soft snacks only. No crisp for stool eating, and nothing sold as a walk reward. That is why the can says “For dogs that eat stool” first and “crisps” second: plain dog crisps at €2.49 must not set the price. Not a check of every German shop.</aside>
+</section>
+<section id="en-6" class="dark">
+<p class="k">Concept video</p><p class="h">CRISP in 30&nbsp;seconds.</p><p class="foot">Silent · AI images</p><video class="ph" style="object-fit:contain;background:#16191c" src="a/film_en.mp4" poster="a/poster_en.jpg" muted loop playsinline controls></video>
+<aside>Silent concept film, English and Hungarian versions.</aside>
+</section>
+<section id="en-7" class="light">
+<p class="k">How to use</p><p class="h">Pocket.<br>Pop.<br><i>Reward.</i></p><p class="foot">One crisp each time he turns away from&nbsp;the&nbsp;verge.</p><img class="ph" src="a/how.jpg" alt="On a winter walk a woman holds out one crisp from the CRISP can; her Labrador turns towards her" style="object-position:center 20%">
+<aside>1. Pick the can by dog size: S, M or L. 2. The can goes in the coat pocket for every walk. 3. Pop the lid; one crisp each time the dog turns away from the verge. 4. A new can every month. The rewards are part of the daily serving, not extra: 4, 6 or 8 crisps a day by size. Those numbers are placeholders; the chemist sets the final serving.</aside>
+</section>
+<section id="en-8" class="light">
+<div class="vc" style="left:0px;width:640px;background:#f5e8c8"><span class="dot" style="background:#d9a93a"></span><p class="vn">S</p><p class="vl">Up to 10&nbsp;kg</p></div><div class="vc" style="left:640px;width:640px;background:#f7dccf"><span class="dot" style="background:#e2683c"></span><p class="vn">M</p><p class="vl">10–25&nbsp;kg</p></div><div class="vc" style="left:1280px;width:640px;background:#ecd5d3"><span class="dot" style="background:#6e2a2a"></span><p class="vn">L</p><p class="vl">Over 25&nbsp;kg</p></div><p class="k">Three sizes, same can</p>
+<aside>Same crisp, same can size; only the band colour and the daily serving change (placeholders: 4, 6 or 8 crisps a day). One M can lasts a 20 kg dog about a month. Mustard, persimmon and oxblood bands.</aside>
+</section>
+<section id="en-9" class="light">
+<p class="k">What we ask the lab</p><p class="num">€8.76</p><p class="sub">or less for a&nbsp;month’s can of&nbsp;CRISP</p><p class="foot">Crisps, can and label&nbsp;included.</p><img class="ph" src="a/work.jpg" alt="Gloved hands slide a tray of crisps from a bakery oven onto cooling racks">
+<aside>One question, asked once, when CRISP’s turn comes: can you make a month’s can for €8.76 or less? Also to ask: can the lab bake a thin dry crisp, or does it need a partner bakery; humic and fibre per crisp; shelf life once the can is open; the smallest test batch. If ads cost €45 per new customer, the target falls to €5.76. At a sale price of €29.90 a month (€99.90 for four months) it would be €4.00; at €24.90 CRISP does not work.</aside>
+</section>
+<section id="en-10" class="light">
+<p class="k">What one order earns</p><p class="num">€29.87</p><p class="sub">profit on a first four&#8209;month&nbsp;order</p><p class="foot">Planned price €127.90, lab&nbsp;target €8.76&nbsp;a&nbsp;month.</p><img class="ph" src="a/shot.jpg" alt="The CRISP can, M size, in a white studio with frost" style="object-position:center 40%">
+<aside>Planned four-month price €127.90. Lab €35.04 (4 × €8.76, our target, not a quote). VAT, shipping, card fees and packing €21.56. Ads and running costs €41.44. Left €29.87, 25% of net sales. A four-month reorder leaves €71.31. A one-month can at €37.90 loses €26.07 on a new customer, so ads sell the four-month pack. Shipping €9.20 is an estimate, not verified; VAT 7% is to be confirmed.</aside>
+</section>
+<section id="en-11" class="light">
+<p class="k">How we sell</p><p class="h">One can a month. <i>Always one in the&nbsp;pocket.</i></p><p class="foot">Meta ad to our own&nbsp;shop.</p><img class="ph" src="a/refill.jpg" alt="At the coat hooks, hands swap an empty CRISP can for a full one in the parka pocket" style="object-position:center 30%">
+<aside>Step 1: CRISP M in our own Shopify shop, four-month pack, a €600 Meta ad test; then a monthly can by subscription. We own the customer. Step 2, months 2–3: a second pocket can as an add-on, and CRISP offered at checkout to GROUND buyers (same humic base). Step 3: kits with GROUND once CRISP sells on its own. Place in the launch order not decided. Goals per product: $20k sales a month by month 6, $50k by month 12, $80k by month 18–24.</aside>
+</section>
+<section id="en-12" class="light">
+<p class="k">Launch budget</p><p class="h">What CRISP costs to&nbsp;launch.</p><p class="foot">Not included: a partner bakery, if&nbsp;needed.</p><div class="field"><p class="fbig"><span style="font-size:118px">€1,800–3,400</span></p><p class="fsub">one&#8209;off, including a&nbsp;€600&nbsp;ad&nbsp;test</p></div>
+<aside>Lab test batch €430–860; printed cans and labels, first run €300–700; lawyer, one consult €300–1,000; packaging law, year 1 €205; Meta ad test €600. Total €1,835–3,365, rounded on the slide. If the lab cannot bake crisps, a partner bakery would add a cost we have no quote for. Once live, about €700 a month: ads at $20 a day ≈ €520, Shopify €36, apps €45, content €60–100, packaging law €17. Estimates, not quotes.</aside>
+</section>
+<section id="en-13" class="light">
+<p class="k">Phase 2</p><p class="h">Amazon later, not&nbsp;at&nbsp;launch.</p><p class="foot">Own shop first: we keep the&nbsp;buyer’s&nbsp;email.</p><div class="field"><p class="fbig">Month 6</p><p class="fsub">after CRISP’s launch, on&nbsp;Amazon.de</p></div>
+<aside>From about month 6 after CRISP’s launch, once monthly cans show that people come back. Through Synovae Kft.’s own EU seller account, Amazon.de first. Amazon fees are not checked; no Amazon data is used in this deck.</aside>
+</section>
+<section id="en-14" class="light">
+<p class="k">Risks and EU rules</p><p class="h">Four things could stop&nbsp;CRISP.</p><div class="field rf"><div class="ri"><p class="rw">Price</p><p class="rl">only one brand proves €38</p></div><div class="ri"><p class="rw">Crisp</p><p class="rl">the lab may need a bakery</p></div><div class="ri"><p class="rw">Demand</p><p class="rl">searches slowly falling</p></div><div class="ri"><p class="rw">Wording</p><p class="rl">no health claims</p></div></div>
+<aside>Price: Treatsy is the only proof of about €38 a month and has few reviews; most of the market sits at €10–13. If Meta shows we must sell near €25, CRISP does not work. Crisp: a thin baked crisp is not yet confirmed with the lab. Cost: no lab price yet. Demand: searches steady but slowly falling over 5 years; the market leader is declining. Wording: EU feed law (Reg. 767/2009, Art. 13) bars claims to treat or prevent illness; “for dogs that eat stool” is what competitors already print, checked once by a lawyer.</aside>
+</section>
+<section id="en-15" class="dark">
+<p class="k">From here</p><p class="h">GROUND first. <i>CRISP when its turn&nbsp;comes.</i></p><p class="foot">Then one lab price: €8.76&nbsp;or&nbsp;less.</p><img class="ph" src="a/end.jpg" alt="A fox-red Labrador sits by a frosty field gate with the CRISP can on the post" style="object-position:center 55%">
+<aside>1. GROUND launches: test order, then first ads. 2. Agree CRISP’s place in the launch order (STILL, COIL and DUO are already in line). 3. CRISP’s turn: one lab question, €8.76 or less for a month’s can, and whether the lab can bake the crisp. 4. If the price works: a small test batch of CRISP M. 5. CRISP goes live in our shop with a €600 Meta ad test. Prepared by Jairo, for partners only.</aside>
+</section>
+<section id="hu-1" class="dark" lang="hu">
+<img class="ph cov" src="a/cover.jpg" alt="Deres mezei úton egy nő leguggol, és egy falatot ad vörös labradorjának a nyitott CRISP dobozból" style="object-position:100% center"><p class="k">A kutyád ürüléket<br>eszik sétán</p><p class="quote">„Már nem kiabálok ‘Fúj!’-t minden sétán. Helyette kipattintom a&nbsp;dobozt.”</p><p class="brand">CRISP<br><span class="thin">Napi falat ürüléket evő&nbsp;kutyáknak</span></p>
+<aside>A probléma: a kutya sétán ürüléket eszik, a gazdi minden alkalommal rákiabál. A CRISP napi ropogós falat zsebben hordható dobozban: a fedél pattanása a jel, és minden alkalommal, amikor a kutya elfordul a fűtől, kap egy falatot; mindez a napi adag része. Készítette: Jairo, csak partnereknek. A képek MI-koncepciók.</aside>
+</section>
+<section id="hu-2" class="light" lang="hu">
+<p class="k">A CRISP röviden</p><p class="h">Ropogós falat sétára. <i>Doboz a&nbsp;zsebbe.</i></p><p class="foot">Humin alap, mint a&nbsp;GROUND.</p><img class="ph" src="a/open.jpg" alt="Oldalára fektetett CRISP doboz palalapon, kicsúszó falatokkal, egy kettétörve">
+<aside>Tervezett ár havi 37,90 €, négy hónapra 127,90 €. A CRISP akkor működik, ha egy havi doboz a labornál legfeljebb 8,76 €. Így egy első, négyhavi rendelésből 29,87 € marad. A legközelebbi versenytárs ezen az áron a Treatsy, havi 37,99 € (zooplus.de, 2026. dec. 27.). A bevezetési sorrendben a helye még nincs eldöntve (eddig: GROUND, STILL, COIL, DUO).</aside>
+</section>
+<section id="hu-3" class="light" lang="hu">
+<p class="k">Piaci bizonyíték</p><p class="h">A németek már fizetnek az&nbsp;ürülékevés&nbsp;ellen.</p><p class="foot">Treatsy, zooplus.de, dec.&nbsp;27.</p><div class="field"><p class="fbig">37,99&nbsp;€</p><p class="fsub">havonta a&nbsp;Treatsynél<span style="display:block;font-family:Inter,Arial,sans-serif;font-size:150px;font-weight:300;letter-spacing:-.04em;line-height:1;color:#c4502a;margin-top:56px">12,50&nbsp;€</span><span style="display:block;margin-top:32px">havonta, a piac&nbsp;közepe</span></p></div>
+<aside>Havonta, 20 kg-os kutyára. Treatsy falat az ürülékevés ellen: 60 db 37,99 €, napi 2 = havi 37,99 € (zooplus.de, dec. 27.; csak kb. 10 értékelés). REAVET drops: 180 db 24,99 €, napi kb. 3 = 12,50 € (zooplus.de, dec. 27.). Lucky Pets tabletta: kb. 300 db 24,93 €, napi 4 = 9,97 € (luckypets.de, dec. 26.). Tierliebhaber drops 43,90 €, Leo Löwenherz 39,90 €, AniForte 34,99 € csomagonként, havi költség nem látszik. Hátrányok: csak a Treatsy igazolja a 38 €-t; a keresések stabilak, de lassan csökkennek (Google Trends, 5 év); a piacvezető Tierliebhaber visszaesőben. Brandsearch: Tierliebhaber 137 hirdetés, Lucky Pets 56 hirdetés.</aside>
+</section>
+<section id="hu-4" class="mist" lang="hu">
+<p class="k">A régi módszer</p><p class="h">Egy doboz falat, amit&nbsp;kiköp.</p><p class="foot"><b>CRISP:</b> falat, amit akar, sétán&nbsp;adva.</p><img class="ph" src="a/old.jpg" alt="Egy labrador a kanapén elfordul egy puha barna dropstól, mellette egy fehér doboz" style="object-position:center 60%">
+<aside>Ami kapható: drops, tabletta és puha falat, otthon adva. A panasz, amit két márkánál is megtaláltunk: a kutya nem kéri a dropsot, vagy kiköpi (német 1–3 csillagos értékelések, dec. 26.). Az ürülékevés pedig sétán történik, nem otthon. A CRISP száraz, ropogós falat, amit a kutya jutalomként akar, ott adva, ahol a szokás történik.</aside>
+</section>
+<section id="hu-5" class="dark" lang="hu">
+<p class="k">Ami új benne</p><p class="h">Ropogós falat, feladattal. <i>Ott, ahol a&nbsp;gond&nbsp;van.</i></p><p class="foot">A zooplus.de-n nincs&nbsp;ilyen.</p><img class="ph" src="a/first.jpg" alt="Kesztyűs kéz vékony ropogós falatokat tart, az egyik kettétörve">
+<aside>Keresések a zooplus.de-n, 2026. dec. 26.: a „Hundechips” csak sima húschipset ad (BULT, 2,49 €); a „Kotfressen” csak dropsot, tablettát és puha falatot. Nincs ropogós falat az ürülékevés ellen, és semmit nem árulnak sétajutalomként. Ezért áll a dobozon elöl a „For dogs that eat stool”, és csak utána a „crisps”: a 2,49 €-s sima kutyachips nem szabhatja meg az árat. Nem minden német bolt ellenőrzése.</aside>
+</section>
+<section id="hu-6" class="dark" lang="hu">
+<p class="k">Koncepcióvideó</p><p class="h">A CRISP 30&nbsp;másodpercben.</p><p class="foot">Hang nélkül · MI-képek</p><video class="ph" style="object-fit:contain;background:#16191c" src="a/film_hu.mp4" poster="a/poster_hu.jpg" muted loop playsinline controls></video>
+<aside>Hang nélküli koncepciófilm, angol és magyar változatban.</aside>
+</section>
+<section id="hu-7" class="light" lang="hu">
+<p class="k">Használat</p><p class="h">Zseb.<br>Pattintás.<br><i>Jutalom.</i></p><p class="foot">Egy falat, valahányszor elfordul a&nbsp;fűtől.</p><img class="ph" src="a/how.jpg" alt="Téli sétán egy nő egy falatot nyújt a CRISP dobozból; a labrador felé fordul" style="object-position:center 20%">
+<aside>1. Válaszd ki a dobozt a kutya mérete szerint: S, M vagy L. 2. A doboz minden sétán a kabátzsebben van. 3. Pattintsd ki a fedelet; egy falat, valahányszor a kutya elfordul a fűtől. 4. Havonta új doboz. A jutalmak a napi adag részei, nem azon felül: méret szerint napi 4, 6 vagy 8 falat. Ezek ideiglenes számok; a végleges adagot a kémikus állítja be.</aside>
+</section>
+<section id="hu-8" class="light" lang="hu">
+<div class="vc" style="left:0px;width:640px;background:#f5e8c8"><span class="dot" style="background:#d9a93a"></span><p class="vn">S</p><p class="vl">10&nbsp;kg-ig</p></div><div class="vc" style="left:640px;width:640px;background:#f7dccf"><span class="dot" style="background:#e2683c"></span><p class="vn">M</p><p class="vl">10–25&nbsp;kg</p></div><div class="vc" style="left:1280px;width:640px;background:#ecd5d3"><span class="dot" style="background:#6e2a2a"></span><p class="vn">L</p><p class="vl">25&nbsp;kg felett</p></div><p class="k">Három méret, egy doboz</p>
+<aside>Ugyanaz a falat, ugyanaz a dobozméret; csak a szalag színe és a napi adag változik (ideiglenesen napi 4, 6 vagy 8 falat). Egy M doboz egy 20 kg-os kutyának kb. egy hónapig tart. Mustár, narancs és bordó szalag.</aside>
+</section>
+<section id="hu-9" class="light" lang="hu">
+<p class="k">Mit kérünk a labortól</p><p class="num">8,76&nbsp;€</p><p class="sub">vagy kevesebb egy havi CRISP&nbsp;dobozért</p><p class="foot">A falatokkal, a dobozzal és a&nbsp;címkével&nbsp;együtt.</p><img class="ph" src="a/work.jpg" alt="Kesztyűs kezek egy tálca falatot húznak ki a sütőből a hűtőrácsra">
+<aside>Egy kérdés, egyszer, amikor a CRISP sorra kerül: elkészíthető-e egy havi doboz legfeljebb 8,76 €-ért? Még kérdezendő: tud-e a labor vékony, száraz, ropogós falatot sütni, vagy partnerpékség kell; mennyi humin és rost legyen egy falatban; eltarthatóság nyitott doboznál; a legkisebb próbagyártás. Ha a hirdetés új vásárlónként 45 €, a cél 5,76 €-ra csökken. Havi 29,90 €-s (négy hónapra 99,90 €-s) eladási árnál 4,00 € lenne; 24,90 €-nál a CRISP nem működik.</aside>
+</section>
+<section id="hu-10" class="light" lang="hu">
+<p class="k">Mit hoz egy rendelés</p><p class="num">29,87&nbsp;€</p><p class="sub">nyereség egy első, négyhavi&nbsp;rendelésen</p><p class="foot">Tervezett ár 127,90&nbsp;€, célár a&nbsp;labornál: havi&nbsp;8,76&nbsp;€.</p><img class="ph" src="a/shot.jpg" alt="A CRISP doboz, M méret, fehér stúdióban, dérrel" style="object-position:center 40%">
+<aside>Tervezett ár négy hónapra 127,90 €. Labor 35,04 € (4 × 8,76 €, célár, nem árajánlat). Áfa, szállítás, kártyadíj és csomagolás 21,56 €. Hirdetés és működés 41,44 €. Marad 29,87 €, a nettó árbevétel 25%-a. Egy négyhavi újrarendelés 71,31 €-t hoz. Az egyhavi doboz 37,90 €-ért új vásárlónál 26,07 € veszteség, ezért a hirdetés a négyhavi csomagot adja el. A 9,20 €-s szállítás becslés, nem ellenőrzött; a 7% áfa megerősítendő.</aside>
+</section>
+<section id="hu-11" class="light" lang="hu">
+<p class="k">Így adjuk el</p><p class="h">Havonta egy doboz. <i>Mindig egy a&nbsp;zsebben.</i></p><p class="foot">Meta&#8209;hirdetés, saját&nbsp;bolt.</p><img class="ph" src="a/refill.jpg" alt="A fogasnál kezek kicserélik az üres CRISP dobozt egy telire a kabátzsebben" style="object-position:center 30%">
+<aside>1. lépés: CRISP M a saját Shopify-boltunkban, négyhavi csomag, 600 €-s Meta-hirdetési teszt; utána havi doboz előfizetéssel. A vásárló a miénk. 2. lépés, 2–3. hónap: egy második zsebdoboz kiegészítőként, és a pénztárnál a GROUND-vásárlóknak is ajánljuk (ugyanaz a humin alap). 3. lépés: csomagok a GROUND-dal, ha a CRISP önállóan is fogy. A bevezetési sorrendben a helye még nincs eldöntve. Cél termékenként: havi 20 ezer $ a 6. hónapra, 50 ezer $ a 12.-re, 80 ezer $ a 18–24.-re.</aside>
+</section>
+<section id="hu-12" class="light" lang="hu">
+<p class="k">Indulási költségvetés</p><p class="h">Ennyibe kerül<br>a&nbsp;CRISP&nbsp;indítása.</p><p class="foot">Nincs benne: partnerpékség, ha&nbsp;kell.</p><div class="field"><p class="fbig"><span style="font-size:118px">1800–3400&nbsp;€</span></p><p class="fsub">egyszeri,<br>600&nbsp;€ hirdetési&nbsp;teszttel&nbsp;együtt</p></div>
+<aside>Próbagyártás 430–860 €; nyomott dobozok és címkék, első sorozat 300–700 €; ügyvéd, egy konzultáció 300–1000 €; csomagolási törvény, 1. év 205 €; Meta-hirdetési teszt 600 €. Összesen 1835–3365 €, a dián kerekítve. Ha a labor nem tud ropogós falatot sütni, egy partnerpékség költsége jön hozzá, erre még nincs árajánlat. Indulás után kb. havi 700 €: hirdetés napi 20 $ ≈ 520 €, Shopify 36 €, alkalmazások 45 €, tartalom 60–100 €, csomagolási törvény 17 €. Becslések, nem árajánlatok.</aside>
+</section>
+<section id="hu-13" class="light" lang="hu">
+<p class="k">2. fázis</p><p class="h">Amazon később, nem&nbsp;induláskor.</p><p class="foot">Előbb saját bolt: a&nbsp;vevő e&#8209;mail&#8209;címe&nbsp;a&nbsp;miénk.</p><div class="field"><p class="fbig">6. hónap</p><p class="fsub">a CRISP indulása után, az&nbsp;Amazon.de&#8209;n</p></div>
+<aside>Nagyjából a CRISP indulása utáni 6. hónaptól, ha a havi dobozok igazolják a visszatérést. A Synovae Kft. saját uniós eladói fiókjával, először az Amazon.de-n. Az Amazon-díjakat nem ellenőriztük; a prezentáció nem használ Amazon-adatot.</aside>
+</section>
+<section id="hu-14" class="light" lang="hu">
+<p class="k">Kockázatok és uniós szabályok</p><p class="h">Négy dolog állíthatja meg a&nbsp;CRISP&#8209;et.</p><div class="field rf"><div class="ri"><p class="rw">Ár</p><p class="rl">csak egy márka igazolja a 38&nbsp;€-t</p></div><div class="ri"><p class="rw">Falat</p><p class="rl">pékség kellhet hozzá</p></div><div class="ri"><p class="rw">Kereslet</p><p class="rl">a keresések lassan csökkennek</p></div><div class="ri"><p class="rw">Szöveg</p><p class="rl">egészségre vonatkozó állítás tilos</p></div></div>
+<aside>Ár: csak a Treatsy igazolja a havi kb. 38 €-t, kevés értékeléssel; a piac nagy része 10–13 € között van. Ha a Meta azt mutatja, hogy 25 € körül kell eladnunk, a CRISP nem működik. Falat: a vékony, sült, ropogós falatot a labor még nem erősítette meg. Költség: még nincs laborár. Kereslet: a keresések stabilak, de 5 év alatt lassan csökkennek; a piacvezető visszaesőben. Szöveg: az uniós takarmányjog (767/2009/EK rendelet, 13. cikk) tiltja a betegség kezelésére vagy megelőzésére utaló állítást; a „for dogs that eat stool” szöveget a versenytársak már használják, egy ügyvéd egyszer ellenőrzi.</aside>
+</section>
+<section id="hu-15" class="dark" lang="hu">
+<p class="k">Innen tovább</p><p class="h">Előbb a GROUND. <i>A&nbsp;CRISP, ha sorra&nbsp;kerül.</i></p><p class="foot">Utána egy laborár: legfeljebb&nbsp;8,76&nbsp;€.</p><img class="ph" src="a/end.jpg" alt="Vörös labrador ül egy deres mezei kapunál, a kapuoszlopon a CRISP doboz" style="object-position:center 55%">
+<aside>1. Elindul a GROUND: próbarendelés, majd az első hirdetések. 2. Megállapodunk a CRISP helyéről a bevezetési sorrendben (a STILL, a COIL és a DUO már sorban áll). 3. A CRISP sorra kerül: egy laborkérdés, legfeljebb 8,76 € egy havi dobozért, és hogy a labor meg tudja-e sütni a falatot. 4. Ha az ár megfelel: kis próbagyártás a CRISP M-ből. 5. A CRISP elindul a boltunkban, 600 €-s Meta-hirdetési teszttel. Készítette: Jairo, csak partnereknek.</aside>
+</section>
+</div></div>
+<div id="bar">
+<button id="en" aria-label="English">EN</button><button id="hu" aria-label="Magyar">HU</button>
+<span class="sp"></span>
+<button id="prev" aria-label="Previous slide">&#8592;</button><span id="count"></span><button id="next" aria-label="Next slide">&#8594;</button>
+<span class="sp"></span>
+<button id="fs" aria-label="Full screen">&#9974;</button>
+</div>
+<script>
+(function(){
+  var all=[].slice.call(document.querySelectorAll('#stage>section'));
+  var lang='en', idx=0;
+  function list(){return all.filter(function(s){return s.id.indexOf(lang+'-')===0});}
+  function fit(){var v=document.getElementById('viewport');var k=Math.min(v.clientWidth/1920,v.clientHeight/1080);document.getElementById('stage').style.transform='scale('+k+')';}
+  function show(){
+    var L=list(); if(idx<0)idx=0; if(idx>=L.length)idx=L.length-1;
+    all.forEach(function(s){s.classList.remove('on');s.querySelectorAll('video').forEach(function(v){v.pause();});});
+    var cur=L[idx]; cur.classList.add('on');
+    cur.querySelectorAll('video').forEach(function(v){try{v.currentTime=0;var p=v.play();if(p&&p.catch)p.catch(function(){});}catch(e){}});
+    document.getElementById('count').textContent=(idx+1)+' / '+L.length;
+    document.getElementById('en').classList.toggle('act',lang==='en');
+    document.getElementById('hu').classList.toggle('act',lang==='hu');
+    document.documentElement.lang=lang;
+    try{history.replaceState(null,'','#'+lang+'-'+(idx+1));}catch(e){}
+  }
+  function go(d){idx+=d;show();}
+  function fromHash(){var m=/^#(en|hu)-(\d+)$/.exec(location.hash); if(m){lang=m[1];idx=parseInt(m[2],10)-1;return true;}return false;}
+  fromHash();
+  window.addEventListener('hashchange',function(){if(fromHash())show();});
+  document.getElementById('prev').onclick=function(){go(-1)};
+  document.getElementById('next').onclick=function(){go(1)};
+  document.getElementById('en').onclick=function(){lang='en';show()};
+  document.getElementById('hu').onclick=function(){lang='hu';show()};
+  document.getElementById('fs').onclick=function(){var d=document.documentElement;if(!document.fullscreenElement){(d.requestFullscreen||d.webkitRequestFullscreen||function(){}).call(d);}else{document.exitFullscreen();}};
+  document.addEventListener('keydown',function(e){if(['ArrowRight','PageDown',' '].indexOf(e.key)>-1){e.preventDefault();go(1);}else if(['ArrowLeft','PageUp'].indexOf(e.key)>-1){e.preventDefault();go(-1);}});
+  var x0=null;document.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  document.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)go(dx<0?1:-1);x0=null;},{passive:true});
+  window.addEventListener('resize',fit); fit(); show();
+})();
+</script>
+</body>
+</html>
